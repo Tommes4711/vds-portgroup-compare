@@ -1,0 +1,7 @@
+# Laufzeit-Artefakte (koennen Umgebungsdaten enthalten - nicht einchecken)
+Logs/
+*.log
+*.ReferenceConfig.json
+!*.ReferenceConfig.example.json
+PortgroupCompare_*.html
+.DS_Store

@@ -1,0 +1,71 @@
+{
+  "vcenter01.example.local": {
+    "Backend": {
+      "SourcePortgroup": "VLAN100_Example_Backend",
+      "SourceVDSwitch": "Example_Backend_vDS",
+      "SavedAt": "2026-01-01T12:00:00",
+      "Settings": [
+        {
+          "Label": "Traffic Shaping In - Enabled",
+          "Value": "No"
+        },
+        {
+          "Label": "Traffic Shaping In - Average Bandwidth",
+          "Value": "100 Mbit/s"
+        },
+        {
+          "Label": "Traffic Shaping In - Peak Bandwidth",
+          "Value": "100 Mbit/s"
+        },
+        {
+          "Label": "Traffic Shaping In - Burst Size",
+          "Value": "104857600"
+        },
+        {
+          "Label": "Traffic Shaping Out - Enabled",
+          "Value": "No"
+        },
+        {
+          "Label": "Traffic Shaping Out - Average Bandwidth",
+          "Value": "100 Mbit/s"
+        },
+        {
+          "Label": "Traffic Shaping Out - Peak Bandwidth",
+          "Value": "100 Mbit/s"
+        },
+        {
+          "Label": "Traffic Shaping Out - Burst Size",
+          "Value": "104857600"
+        },
+        {
+          "Label": "Load Balancing",
+          "Value": "Route based on originating virtual port"
+        },
+        {
+          "Label": "Notify Switches",
+          "Value": "Yes"
+        },
+        {
+          "Label": "Failback",
+          "Value": "Yes"
+        },
+        {
+          "Label": "Network Failure Detection",
+          "Value": "Link status only"
+        },
+        {
+          "Label": "Uses LAG",
+          "Value": "Yes"
+        },
+        {
+          "Label": "Active Uplinks",
+          "Value": "1"
+        },
+        {
+          "Label": "Standby Uplinks",
+          "Value": "0"
+        }
+      ]
+    }
+  }
+}
